@@ -41,7 +41,7 @@ OC.L10N.register(
     "Meeting name (max 3000 characters)" : "Mødets navn (højst 3000 tegn)",
     "Allow guests" : "Tillad gæster",
     "Guest pin" : "Gæstens pinkode",
-    "Cancel" : "Annullér",
+    "Cancel" : "Annuller",
     "Create" : "Opret"
 },
 "nplurals=2; plural=(n != 1);");
