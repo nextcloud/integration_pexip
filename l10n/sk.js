@@ -11,7 +11,7 @@ OC.L10N.register(
     "Pexip admin options saved" : "Možnosti správcu Pexip boli uložené",
     "Failed to save Pexip admin options" : "Nepodarilo sa uložiť možnosti správcu Pexip",
     "Pexip base URL" : "Základná adresa URL Pexip",
-    "https://…" : "https://...",
+    "https://…" : "https://…",
     "Guests allowed" : "Hostia sú povolení",
     "No guest access" : "Prístup hostí nie je povolený",
     "Guests can present" : "Hostia môžu prezentovať",
@@ -39,7 +39,7 @@ OC.L10N.register(
     "Create a meeting" : "Vytvoriť stretnutie",
     "Name" : "Názov",
     "Meeting name (max 3000 characters)" : "Názov stretnutia (najviac 3000 znakov)",
-    "Allow guests" : "Povoliť hostí",
+    "Allow guests" : "Povoliť prístup hosťom",
     "Guest pin" : "PIN hosťa",
     "Cancel" : "Zrušiť",
     "Create" : "Vytvoriť"
