@@ -4,6 +4,7 @@ OC.L10N.register(
     "Connected accounts" : "Akun yang terhubung",
     "https://…" : "[https://…](https://…)",
     "Name" : "Nama",
+    "Allow guests" : "Izinkan tamu",
     "Cancel" : "Batal",
     "Create" : "Buat"
 },
