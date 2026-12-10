@@ -10,11 +10,13 @@ namespace OCA\Pexip\Service;
 use DateTime;
 use Exception;
 use OCA\Pexip\AppInfo\Application;
+use OCA\Pexip\AuditLog\Operation;
 use OCA\Pexip\Db\Call;
 use OCA\Pexip\Db\CallMapper;
 use OCP\AppFramework\Db\DoesNotExistException;
 use OCP\AppFramework\Db\MultipleObjectsReturnedException;
 use OCP\Collaboration\Reference\IReferenceManager;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IAppConfig;
 use Throwable;
 
@@ -24,6 +26,7 @@ class PexipService {
 		private IAppConfig $appConfig,
 		private IReferenceManager $referenceManager,
 		private CallMapper $callMapper,
+		private IEventDispatcher $eventDispatcher,
 	) {
 	}
 
@@ -114,6 +117,11 @@ class PexipService {
 				$userId, $pexipId, $description, $pin, $guestPin,
 				$guestsCanPresent, $allowGuests
 			);
+			$this->eventDispatcher->dispatchTyped(Operation::CallCreated->event('Pexip call %s was created by user %s, guest access: %s', [
+				'pexipId' => $pexipId,
+				'userId' => $userId,
+				'allowGuests' => $allowGuests ? 'allowed' : 'not allowed',
+			]));
 			$callArray = $call->jsonSerialize();
 			$pexipUrl = $this->appConfig->getValueString(Application::APP_ID, 'pexip_url');
 			$callArray['link'] = $this->getCallLink($pexipUrl, $call->getPexipId());
@@ -135,6 +143,10 @@ class PexipService {
 		$deletedCall = $this->callMapper->deleteUserCallFromPexipId($userId, $pexipId);
 		if ($deletedCall !== null) {
 			$this->referenceManager->invalidateCache('pexip', $pexipId);
+			$this->eventDispatcher->dispatchTyped(Operation::CallDeleted->event('Pexip call %s was deleted by user %s', [
+				'pexipId' => $pexipId,
+				'userId' => $userId,
+			]));
 		}
 		return $deletedCall !== null;
 	}
