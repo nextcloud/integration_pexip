@@ -10,6 +10,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## 3.1.0 – 2026-12-18
+
+### Added
+
+- Support Nextcloud 36 @janepie [#31](https://github.com/nextcloud/integration_pexip/pull/31)
+- Audit logging @AndyScherzinger [#30](https://github.com/nextcloud/integration_pexip/pull/30)
+
+### Changed
+- updated dependencies @janepie [#31](https://github.com/nextcloud/integration_pexip/pull/31)
+
+
 ## 3.0.0 – 2026-07-24
 
 ### Changed
