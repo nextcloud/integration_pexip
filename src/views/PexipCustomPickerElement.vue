@@ -128,6 +128,7 @@ import PexipCall from '../components/PexipCall.vue'
 import axios from '@nextcloud/axios'
 import { generateUrl } from '@nextcloud/router'
 import { showError } from '@nextcloud/dialogs'
+import '@nextcloud/dialogs/style.css'
 
 export default {
 	name: 'PexipCustomPickerElement',

@@ -11,7 +11,7 @@
 Pexip meetings and immediately get a meeting link.
 
 More information in the [project's README](https://github.com/nextcloud/integration_pexip/#readme).]]></description>
-	<version>3.0.0</version>
+	<version>3.1.0</version>
 	<licence>agpl</licence>
 	<author>Julien Veyssier</author>
 	<namespace>Pexip</namespace>
@@ -26,7 +26,7 @@ More information in the [project's README](https://github.com/nextcloud/integrat
 	<screenshot>https://github.com/nextcloud/integration_pexip/raw/main/img/screenshots/screenshot3.jpg</screenshot>
 	<screenshot>https://github.com/nextcloud/integration_pexip/raw/main/img/screenshots/screenshot4.jpg</screenshot>
 	<dependencies>
-		<nextcloud min-version="35" max-version="35"/>
+		<nextcloud min-version="35" max-version="36"/>
 	</dependencies>
 	<background-jobs>
 		<job>OCA\Pexip\Cron\CleanupCalls</job>
