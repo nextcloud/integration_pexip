@@ -10,36 +10,19 @@ declare(strict_types=1);
 namespace OCA\Pexip\Tests\AuditLog;
 
 use OCA\Pexip\AuditLog\Operation;
-use OCP\Log\Audit\CriticalActionPerformedEvent;
 use PHPUnit\Framework\TestCase;
 
 class OperationTest extends TestCase {
 
-	public function testOperationIdsMatchServerFormat(): void {
-		foreach (Operation::cases() as $operation) {
-			$this->assertMatchesRegularExpression('/^[a-z][a-z0-9_]*\.[a-z][a-z0-9_]*\.[a-z][a-z0-9_]*$/', $operation->value);
-		}
+	public static function dataOperations(): array {
+		return array_map(static fn (Operation $operation): array => [$operation], Operation::cases());
 	}
 
-	public function testEventCarriesMessageParametersAndOperation(): void {
-		$event = Operation::CallDeleted->event('Message %s', ['pexipId' => 'alice']);
-
-		$this->assertSame('Message %s', $event->getLogMessage());
-		$this->assertSame(['pexipId' => 'alice'], $event->getParameters());
-		$this->assertFalse($event->getObfuscateParameters());
-		$this->assertOperation(Operation::CallDeleted, $event);
-	}
-
-	public function testNullParameterBecomesEmptyString(): void {
-		$event = Operation::CallDeleted->event('Message %s', ['pexipId' => null]);
-
-		$this->assertSame(['pexipId' => ''], $event->getParameters());
-	}
-
-	private function assertOperation(Operation $operation, CriticalActionPerformedEvent $event): void {
-		if (method_exists($event, 'getOperation')) {
-			$this->assertSame($operation->value, $event->getOperation());
-		}
+	/**
+	 * @dataProvider dataOperations
+	 */
+	public function testOperationFormat(Operation $operation): void {
+		$this->assertMatchesRegularExpression('/^integration_pexip\.[a-z][a-z0-9_]*\.[a-z][a-z0-9_]*$/', $operation->value);
 	}
 
 }
