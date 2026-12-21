@@ -5,7 +5,7 @@ OC.L10N.register(
     "Connected accounts" : "حساب‌های متصل",
     "Pexip integration" : "یکپارچه‌سازی Pexip",
     "Integration of Pexip video call service" : "یکپارچه‌سازی سرویس تماس تصویری Pexip",
-    "The Pexip integration app implements a Smart Picker provider to create\nPexip meetings and immediately get a meeting link.\n\nMore information in the [project's README](https://github.com/nextcloud/integration_pexip/#readme)." : "برنامه یکپارچه‌سازی Pexip یک ارائه‌دهنده Smart Picker برای ایجاد جلسات Pexip و دریافت فوری لینک جلسه پیاده‌سازی می‌کند.",
+    "The Pexip integration app implements a Smart Picker provider to create\nPexip meetings and immediately get a meeting link.\n\nMore information in the [project's README](https://github.com/nextcloud/integration_pexip/#readme)." : "برنامه یکپارچه‌سازی Pexip یک ارائه‌دهنده Smart Picker برای ایجاد\nجلسات Pexip و دریافت فوری لینک جلسه پیاده‌سازی می‌کند.\n\nاطلاعات بیشتر در [README پروژه](https://github.com/nextcloud/integration_pexip/#readme).",
     "On the Pexip side, the \"policy server URI\" must be set to {policyUri}" : "در سمت Pexip، \"URI سرور خط‌مشی\" باید روی {policyUri} تنظیم شود",
     "Nextcloud will generate meeting links like {linkExample}" : "نکست‌کلود لینک‌های جلسه را مانند {linkExample} تولید خواهد کرد",
     "Pexip admin options saved" : "تنظیمات مدیریت Pexip ذخیره شد",
