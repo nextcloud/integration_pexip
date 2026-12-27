@@ -1,5 +1,7 @@
 { "translations": {
+    "https://…" : "https://…",
     "Name" : "ชื่อ",
+    "Allow guests" : "อนุญาตผู้เยี่ยมชม",
     "Cancel" : "Cancel",
     "Create" : "สร้าง"
 },"pluralForm" :"nplurals=1; plural=0;"
