@@ -3,9 +3,9 @@ OC.L10N.register(
     {
     "Pexip meetings" : "Pexip-möten",
     "Connected accounts" : "Anslutna konton",
-    "Pexip integration" : "Pexip-integrering",
+    "Pexip integration" : "Integrering med Pexip",
     "Integration of Pexip video call service" : "Integrering av videosamtalstjänsten Pexip",
-    "The Pexip integration app implements a Smart Picker provider to create\nPexip meetings and immediately get a meeting link.\n\nMore information in the [project's README](https://github.com/nextcloud/integration_pexip/#readme)." : "Integreringsappen Pexip implementerar en leverantör för smartväljaren som skapar\nPexip-möten och omedelbart ger en möteslänk.\n\nMer information finns i [projektets README](https://github.com/nextcloud/integration_pexip/#readme).",
+    "The Pexip integration app implements a Smart Picker provider to create\nPexip meetings and immediately get a meeting link.\n\nMore information in the [project's README](https://github.com/nextcloud/integration_pexip/#readme)." : "Pexip-integreringsappen tillhandahåller en leverantör för smartväljaren som skapar Pexip-möten och direkt ger dig en möteslänk.\n\nMer information finns i [projektets README](https://github.com/nextcloud/integration_pexip/#readme).",
     "On the Pexip side, the \"policy server URI\" must be set to {policyUri}" : "På Pexip-sidan måste \"policy server URI\" ställas in på {policyUri}",
     "Nextcloud will generate meeting links like {linkExample}" : "Nextcloud skapar möteslänkar som {linkExample}",
     "Pexip admin options saved" : "Administratörsinställningarna för Pexip har sparats",
